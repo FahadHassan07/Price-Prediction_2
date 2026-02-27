@@ -1,50 +1,37 @@
-# House Price Prediction AI/ML Project
+House Price Prediction using Machine Learning
 
-This project involves building a machine learning model to predict house prices based on various features. The dataset used for this project is from the Kaggle competition "House Prices - Advanced Regression Techniques". The goal is to develop a model that accurately predicts house prices given a set of input features.
+This project focuses on predicting house prices using machine learning techniques. The goal is to build a regression model that can estimate the price of a house based on different features such as location, area, number of rooms and other relevant attributes.
 
-## Kaggle Competition
-- Dataset: [House Prices - Advanced Regression Techniques](https://www.kaggle.com/c/house-prices-advanced-regression-techniques)
-- Model Score: 87.16% (R-squared score)
+The project demonstrates a complete machine learning workflow starting from data preprocessing to model training and evaluation.
 
-## File Structure
-- `house_price_prediction.ipynb`: Jupyter Notebook containing the code for data preprocessing, exploratory data analysis (EDA), feature engineering, model training, and prediction.
-- `submission.csv`: CSV file containing the predicted house prices for the test dataset.
-- `gbr.pkl`: Pickle file containing the trained GradientBoostingRegressor model.
+Project Overview
 
-## Libraries Used
-- NumPy
-- Pandas
-- Matplotlib
-- Seaborn
-- Scikit-learn
-- XGBoost
+Accurate house price prediction is a common real-world problem in real estate. This project applies supervised machine learning to learn patterns from historical housing data and generate reliable price estimates.
 
-## Data Loading and Analysis
-- The training and test datasets are loaded from CSV files.
-- Exploratory data analysis is performed to understand the structure and characteristics of the data.
-- Data visualization techniques such as histograms, box plots, and heatmaps are used to analyze the distribution of features and identify missing values.
+The workflow includes data cleaning, feature selection, model training, and performance evaluation.
 
-## Data Preprocessing
-- Missing values are handled using appropriate techniques such as imputation or dropping columns.
-- Categorical variables are encoded using one-hot encoding.
-- Numerical features are standardized to ensure uniformity and improve model performance.
+Features
 
-## Model Selection and Training
-- Several regression models are considered, including Linear Regression, SVR, SGDRegressor, KNeighborsRegressor, DecisionTreeRegressor, RandomForestRegressor, GradientBoostingRegressor, XGBRegressor, and MLPRegressor.
-- Cross-validation is used to evaluate each model's performance based on the R-squared score.
-- The GradientBoostingRegressor model is selected based on its superior performance.
+Data preprocessing and cleaning
 
-## Model Evaluation and Prediction
-- The selected model is trained on the training dataset.
-- The trained model is used to make predictions on the test dataset.
-- The predictions are saved to a CSV file (`submission.csv`) for submission.
+Exploratory Data Analysis (EDA)
 
+Feature engineering
 
-## Additional Notes
-- The `submission.csv` file contains the predicted house prices for the test dataset.
-- The trained model (`gbr.pkl`) is stored as a pickle file for future use or deployment.
+Regression model training
 
-For any further inquiries or improvements, feel free to reach out.
+Model evaluation and prediction
 
-### Connect me:
-[Linkedin](https://www.linkedin.com/in/nirdesh-devadiya-55b408209)
+Technology Stack
+
+Python
+
+NumPy
+
+Pandas
+
+Matplotlib / Seaborn
+
+Scikit-learn
+
+Jupyter Notebook
